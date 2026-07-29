@@ -1,0 +1,21 @@
+{
+  "name": "iptv-recorder",
+  "version": "1.0.0",
+  "description": "Enregistreur local de flux IPTV / HLS via FFmpeg",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "iptv",
+    "hls",
+    "ffmpeg",
+    "recorder"
+  ],
+  "author": "Polsa229",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
