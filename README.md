@@ -1,5 +1,7 @@
 # IPTV Recorder
 
+[![CI](https://github.com/Polsa229/iptv-recorder/actions/workflows/ci.yml/badge.svg)](https://github.com/Polsa229/iptv-recorder/actions/workflows/ci.yml)
+
 Application web locale pour enregistrer un flux IPTV / HLS (playlist `.m3u8`) via **FFmpeg**, avec une interface simple dans le navigateur.
 
 > **Développé par Polsa229**  
